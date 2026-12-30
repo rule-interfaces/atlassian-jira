@@ -1,0 +1,4373 @@
+{
+  "namespace": "Atlassian.Jira",
+  "module": "Atlassian Jira",
+  "outer": "Atlassian",
+  "root": "/rest/api/3",
+  "outside": [
+    "/rest/atlassian-connect",
+    "/rest/forge",
+    "/rest/internal"
+  ],
+  "paths": {
+    "/rest/api/3/dashboard/{id}": "/rest/api/3/dashboard/{dashboardId}",
+    "/rest/api/3/dashboard/{id}/copy": "/rest/api/3/dashboard/{dashboardId}/copy",
+    "/rest/api/3/field/{fieldKey}/option": "/rest/api/3/field/{fieldId}/option",
+    "/rest/api/3/field/{fieldKey}/option/suggestions/edit": "/rest/api/3/field/{fieldId}/option/suggestions/edit",
+    "/rest/api/3/field/{fieldKey}/option/suggestions/search": "/rest/api/3/field/{fieldId}/option/suggestions/search",
+    "/rest/api/3/field/{fieldKey}/option/{optionId}": "/rest/api/3/field/{fieldId}/option/{optionId}",
+    "/rest/api/3/field/{fieldKey}/option/{optionId}/issue": "/rest/api/3/field/{fieldId}/option/{optionId}/issue",
+    "/rest/api/3/field/{id}": "/rest/api/3/field/{fieldId}",
+    "/rest/api/3/field/{id}/restore": "/rest/api/3/field/{fieldId}/restore",
+    "/rest/api/3/field/{id}/trash": "/rest/api/3/field/{fieldId}/trash",
+    "/rest/api/3/issue/{issueIdOrKey}/worklog/{id}": "/rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}",
+    "/rest/api/3/issuesecurityschemes/{id}": "/rest/api/3/issuesecurityschemes/{schemeId}",
+    "/rest/api/3/issuesecurityschemes/{issueSecuritySchemeId}/members": "/rest/api/3/issuesecurityschemes/{schemeId}/members",
+    "/rest/api/3/issuetype/{id}": "/rest/api/3/issuetype/{issueTypeId}",
+    "/rest/api/3/issuetype/{id}/alternatives": "/rest/api/3/issuetype/{issueTypeId}/alternatives",
+    "/rest/api/3/issuetype/{id}/avatar2": "/rest/api/3/issuetype/{issueTypeId}/avatar2",
+    "/rest/api/3/notificationscheme/{id}": "/rest/api/3/notificationscheme/{notificationSchemeId}",
+    "/rest/api/3/notificationscheme/{id}/notification": "/rest/api/3/notificationscheme/{notificationSchemeId}/notification",
+    "/rest/api/3/project/{projectId}/email": "/rest/api/3/project/{projectIdOrKey}/email",
+    "/rest/api/3/project/{projectId}/hierarchy": "/rest/api/3/project/{projectIdOrKey}/hierarchy",
+    "/rest/api/3/project/{projectKeyOrId}/issuesecuritylevelscheme": "/rest/api/3/project/{projectIdOrKey}/issuesecuritylevelscheme",
+    "/rest/api/3/project/{projectKeyOrId}/notificationscheme": "/rest/api/3/project/{projectIdOrKey}/notificationscheme",
+    "/rest/api/3/project/{projectKeyOrId}/permissionscheme": "/rest/api/3/project/{projectIdOrKey}/permissionscheme",
+    "/rest/api/3/project/{projectKeyOrId}/securitylevel": "/rest/api/3/project/{projectIdOrKey}/securitylevel",
+    "/rest/api/3/universal_avatar/type/{type}/owner/{owningObjectId}/avatar/{id}": "/rest/api/3/universal_avatar/type/{type}/owner/{entityId}/avatar/{id}",
+    "/rest/api/3/version/{id}": "/rest/api/3/version/{versionId}",
+    "/rest/api/3/version/{id}/mergeto/{moveIssuesTo}": "/rest/api/3/version/{versionId}/mergeto/{moveIssuesTo}",
+    "/rest/api/3/version/{id}/move": "/rest/api/3/version/{versionId}/move",
+    "/rest/api/3/version/{id}/relatedIssueCounts": "/rest/api/3/version/{versionId}/relatedIssueCounts",
+    "/rest/api/3/version/{id}/relatedwork": "/rest/api/3/version/{versionId}/relatedwork",
+    "/rest/api/3/version/{id}/removeAndSwap": "/rest/api/3/version/{versionId}/removeAndSwap",
+    "/rest/api/3/version/{id}/unresolvedIssueCount": "/rest/api/3/version/{versionId}/unresolvedIssueCount",
+    "/rest/api/3/workflow/{entityId}": "/rest/api/3/workflow/{workflowId}",
+    "/rest/api/3/workflowscheme/{id}": "/rest/api/3/workflowscheme/{workflowSchemeId}",
+    "/rest/api/3/workflowscheme/{id}/createdraft": "/rest/api/3/workflowscheme/{workflowSchemeId}/createdraft",
+    "/rest/api/3/workflowscheme/{id}/default": "/rest/api/3/workflowscheme/{workflowSchemeId}/default",
+    "/rest/api/3/workflowscheme/{id}/draft": "/rest/api/3/workflowscheme/{workflowSchemeId}/draft",
+    "/rest/api/3/workflowscheme/{id}/draft/default": "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/default",
+    "/rest/api/3/workflowscheme/{id}/draft/issuetype/{issueType}": "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/issuetype/{issueType}",
+    "/rest/api/3/workflowscheme/{id}/draft/publish": "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/publish",
+    "/rest/api/3/workflowscheme/{id}/draft/workflow": "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/workflow",
+    "/rest/api/3/workflowscheme/{id}/issuetype/{issueType}": "/rest/api/3/workflowscheme/{workflowSchemeId}/issuetype/{issueType}",
+    "/rest/api/3/workflowscheme/{id}/workflow": "/rest/api/3/workflowscheme/{workflowSchemeId}/workflow"
+  },
+  "types": {
+    "AssociatedItemBean": "AssociatedItem",
+    "AuditRecordBean": "AuditRecord",
+    "AvatarUrlsBean": "AvatarUrls",
+    "BulkChangelogResponseBean": "BulkChangelogResponse",
+    "BulkWorklogKeyResponseBean": "BulkWorklogKeyResponse",
+    "ChangedValueBean": "ChangedValue",
+    "ComponentJsonBean": "Component",
+    "CreateFieldAssociationSchemeLinksBean": "CreateFieldAssociationSchemeLinks",
+    "CustomTemplateRequestDTO": "CustomTemplateRequest",
+    "DataClassificationLevelsBean": "DataClassificationLevels",
+    "DataClassificationTagBean": "DataClassificationTag",
+    "GlobalScopeBean": "GlobalScope",
+    "IdOrKeyBean": "IdOrKey",
+    "IssueBean": "Issue",
+    "IssueFieldOptionScopeBean": "IssueFieldOptionScope",
+    "IssueLimitReportResponseBean": "IssueLimitReportResponse",
+    "IssuesJqlMetaDataBean": "IssuesJqlMetaData",
+    "IssuesMetaBean": "IssuesMeta",
+    "JExpEvaluateIssuesJqlMetaDataBean": "JExpEvaluateIssuesJqlMetaData",
+    "JExpEvaluateIssuesMetaBean": "JExpEvaluateIssuesMeta",
+    "JExpEvaluateJiraExpressionResultBean": "JExpEvaluateJiraExpressionResult",
+    "JExpEvaluateMetaDataBean": "JExpEvaluateMetaData",
+    "JQLCountResultsBean": "JQLCountResults",
+    "JiraExpressionEvalContextBean": "JiraExpressionEvalContext",
+    "JiraExpressionEvaluateContextBean": "JiraExpressionEvaluateContext",
+    "JiraExpressionEvaluationMetaDataBean": "JiraExpressionEvaluationMetaData",
+    "JiraExpressionsComplexityBean": "JiraExpressionsComplexity",
+    "JiraExpressionsComplexityValueBean": "JiraExpressionsComplexityValue",
+    "JqlFunctionPrecomputationBean": "JqlFunctionPrecomputation",
+    "JqlFunctionPrecomputationUpdateBean": "JqlFunctionPrecomputationUpdate",
+    "JsonTypeBean": "JsonType",
+    "NotificationSchemeAndProjectMappingJsonBean": "NotificationSchemeAndProjectMapping",
+    "OldToNewSecurityLevelMappingsBean": "OldToNewSecurityLevelMappings",
+    "PageBean2ComponentJsonBean": "ComponentPage",
+    "PageBean2FieldAssociationSchemeFieldSearchResult": "FieldAssociationSchemeFieldSearchResultPage",
+    "PageBean2FieldAssociationSchemeProjectSearchResult": "FieldAssociationSchemeProjectSearchResultPage",
+    "PageBean2GetFieldAssociationSchemeResponse": "GetFieldAssociationSchemeResponsePage",
+    "PageBean2GetProjectsWithFieldSchemesResponse": "GetProjectsWithFieldSchemesResponsePage",
+    "PageBean2JqlFunctionPrecomputationBean": "JqlFunctionPrecomputationPage",
+    "PageBean2ProjectFieldBean": "ProjectFieldPage",
+    "PageBeanBulkContextualConfiguration": "BulkContextualConfigurationPage",
+    "PageBeanChangelog": "ChangelogPage",
+    "PageBeanComment": "CommentPage",
+    "PageBeanComponentWithIssueCount": "ComponentWithIssueCountPage",
+    "PageBeanContext": "ContextPage",
+    "PageBeanContextDefaultValues": "ContextDefaultValuesPage",
+    "PageBeanContextForProjectAndIssueType": "ContextForProjectAndIssueTypePage",
+    "PageBeanContextualConfiguration": "ContextualConfigurationPage",
+    "PageBeanCustomFieldContext": "CustomFieldContextPage",
+    "PageBeanCustomFieldContextDefaultValue": "CustomFieldContextDefaultValuePage",
+    "PageBeanCustomFieldContextOption": "CustomFieldContextOptionPage",
+    "PageBeanCustomFieldContextProjectMapping": "CustomFieldContextProjectMappingPage",
+    "PageBeanDashboard": "DashboardPage",
+    "PageBeanField": "FieldPage",
+    "PageBeanFieldConfigurationDetails": "FieldConfigurationDetailsPage",
+    "PageBeanFieldConfigurationIssueTypeItem": "FieldConfigurationIssueTypeItemPage",
+    "PageBeanFieldConfigurationItem": "FieldConfigurationItemPage",
+    "PageBeanFieldConfigurationScheme": "FieldConfigurationSchemePage",
+    "PageBeanFieldConfigurationSchemeProjects": "FieldConfigurationSchemeProjectsPage",
+    "PageBeanFieldProjectAssociation": "FieldProjectAssociationPage",
+    "PageBeanFilterDetails": "FilterDetailsPage",
+    "PageBeanGroupDetails": "GroupDetailsPage",
+    "PageBeanIssueFieldOption": "IssueFieldOptionPage",
+    "PageBeanIssueSecurityLevelMember": "IssueSecurityLevelMemberPage",
+    "PageBeanIssueSecuritySchemeToProjectMapping": "IssueSecuritySchemeToProjectMappingPage",
+    "PageBeanIssueTypeScheme": "IssueTypeSchemePage",
+    "PageBeanIssueTypeSchemeMapping": "IssueTypeSchemeMappingPage",
+    "PageBeanIssueTypeSchemeProjects": "IssueTypeSchemeProjectsPage",
+    "PageBeanIssueTypeScreenScheme": "IssueTypeScreenSchemePage",
+    "PageBeanIssueTypeScreenSchemeItem": "IssueTypeScreenSchemeItemPage",
+    "PageBeanIssueTypeScreenSchemesProjects": "IssueTypeScreenSchemesProjectsPage",
+    "PageBeanIssueTypeToContextMapping": "IssueTypeToContextMappingPage",
+    "PageBeanNotificationScheme": "NotificationSchemePage",
+    "PageBeanNotificationSchemeAndProjectMappingJsonBean": "NotificationSchemeAndProjectMappingPage",
+    "PageBeanPriority": "PriorityPage",
+    "PageBeanPrioritySchemeWithPaginatedPrioritiesAndProjects": "PrioritySchemeWithPaginatedPrioritiesAndProjectsPage",
+    "PageBeanPriorityWithSequence": "PriorityWithSequencePage",
+    "PageBeanProject": "ProjectPage",
+    "PageBeanProjectDetails": "ProjectDetailsPage",
+    "PageBeanResolutionJsonBean": "ResolutionPage",
+    "PageBeanScreen": "ScreenPage",
+    "PageBeanScreenScheme": "ScreenSchemePage",
+    "PageBeanScreenWithTab": "ScreenWithTabPage",
+    "PageBeanSecurityLevel": "SecurityLevelPage",
+    "PageBeanSecurityLevelMember": "SecurityLevelMemberPage",
+    "PageBeanSecuritySchemeWithProjects": "SecuritySchemeWithProjectsPage",
+    "PageBeanString": "StringPage",
+    "PageBeanUiModificationDetails": "UiModificationDetailsPage",
+    "PageBeanUser": "UserPage",
+    "PageBeanUserDetails": "UserDetailsPage",
+    "PageBeanUserKey": "UserKeyPage",
+    "PageBeanVersion": "VersionPage",
+    "PageBeanWebhook": "WebhookPage",
+    "PageBeanWorkflow": "WorkflowPage",
+    "PageBeanWorkflowScheme": "WorkflowSchemePage",
+    "PageBeanWorkflowTransitionRules": "WorkflowTransitionRulesPage",
+    "PageWithCursorGetPlanResponseForPage": "PlanCursorPage",
+    "PageWithCursorGetTeamResponseForPage": "TeamCursorPage",
+    "PermissionPayloadDTO": "PermissionPayload",
+    "ProjectFieldBean": "ProjectField",
+    "ProjectIdentifierBean": "ProjectIdentifier",
+    "ProjectScopeBean": "ProjectScope",
+    "ResolutionJsonBean": "ResolutionJson",
+    "SecuritySchemeLevelBean": "SecuritySchemeLevel",
+    "SecuritySchemeLevelMemberBean": "SecuritySchemeLevelMember",
+    "StatusWorkflowUsageDTO": "StatusWorkflowUsage",
+    "SuggestedMappingsForPrioritiesRequestBean": "SuggestedMappingsForPrioritiesRequest",
+    "SuggestedMappingsForProjectsRequestBean": "SuggestedMappingsForProjectsRequest",
+    "TaskProgressBeanJsonNode": "TaskProgressOfJsonNode",
+    "TaskProgressBeanObject": "TaskProgressOfAny",
+    "TaskProgressBeanRemoveOptionFromIssuesResult": "TaskProgressOfRemoveOptionFromIssuesResult",
+    "TransitionUpdateDTO": "TransitionUpdate",
+    "UpdateFieldAssociationSchemeLinksBean": "UpdateFieldAssociationSchemeLinks",
+    "UpdatePrioritiesInSchemeRequestBean": "UpdatePrioritiesInSchemeRequest",
+    "UpdatePrioritySchemeResponseBean": "UpdatePrioritySchemeResponse",
+    "UpdateProjectsInSchemeRequestBean": "UpdateProjectsInSchemeRequest",
+    "UserBeanAvatarUrls": "UserAvatarUrls",
+    "UserMigrationBean": "UserMigration",
+    "WorkflowDocumentDTO": "WorkflowDocument",
+    "WorkflowDocumentStatusDTO": "WorkflowDocumentStatus",
+    "WorkflowDocumentVersionBean": "WorkflowDocumentVersion",
+    "WorkflowHistoryItemDTO": "WorkflowHistoryItem",
+    "WorkflowHistoryListResponseDTO": "WorkflowHistoryListResponse",
+    "WorkflowHistoryReadResponseDTO": "WorkflowHistoryReadResponse",
+    "WorkflowProjectUsageDTO": "WorkflowProjectUsage",
+    "WorkflowSchemeProjectUsageDTO": "WorkflowSchemeProjectUsage",
+    "fields": "MandatoryField"
+  },
+  "steps": {
+    "/rest/api/3/app/field/{fieldIdOrKey}": "field",
+    "/rest/api/3/application-properties/{id}": "applicationProperties",
+    "/rest/api/3/applicationrole/{key}": "applicationrole",
+    "/rest/api/3/attachment/content/{id}": "content",
+    "/rest/api/3/attachment/thumbnail/{id}": "thumbnail",
+    "/rest/api/3/attachment/{id}": "attachment",
+    "/rest/api/3/avatar/{type}": "avatar",
+    "/rest/api/3/bulk/queue/{taskId}": "queue",
+    "/rest/api/3/comment/{commentId}": "comment",
+    "/rest/api/3/comment/{commentId}/properties/{propertyKey}": "properties",
+    "/rest/api/3/component/{id}": "component",
+    "/rest/api/3/config/fieldschemes/{id}": "fieldschemes",
+    "/rest/api/3/config/fieldschemes/{id}/fields/{fieldId}": "fields",
+    "/rest/api/3/customFieldOption/{id}": "customFieldOption",
+    "/rest/api/3/dashboard/{dashboardId}": "dashboard",
+    "/rest/api/3/dashboard/{dashboardId}/gadget/{gadgetId}": "gadget",
+    "/rest/api/3/dashboard/{dashboardId}/items/{itemId}": "items",
+    "/rest/api/3/dashboard/{dashboardId}/items/{itemId}/properties/{propertyKey}": "properties",
+    "/rest/api/3/field/{fieldId}": "field",
+    "/rest/api/3/field/{fieldId}/context/{contextId}": "context",
+    "/rest/api/3/field/{fieldId}/context/{contextId}/option/{optionId}": "option",
+    "/rest/api/3/field/{fieldId}/option/{optionId}": "option",
+    "/rest/api/3/fieldconfiguration/{id}": "fieldconfiguration",
+    "/rest/api/3/fieldconfigurationscheme/{id}": "fieldconfigurationscheme",
+    "/rest/api/3/filter/{id}": "filter",
+    "/rest/api/3/filter/{id}/permission/{permissionId}": "permission",
+    "/rest/api/3/issue/createmeta/{projectIdOrKey}": "createmeta",
+    "/rest/api/3/issue/createmeta/{projectIdOrKey}/issuetypes/{issueTypeId}": "issuetypes",
+    "/rest/api/3/issue/properties/{propertyKey}": "properties",
+    "/rest/api/3/issue/{issueIdOrKey}": "issue",
+    "/rest/api/3/issue/{issueIdOrKey}/agents/sessions/{conversationId}": "sessions",
+    "/rest/api/3/issue/{issueIdOrKey}/comment/{id}": "comment",
+    "/rest/api/3/issue/{issueIdOrKey}/properties/{propertyKey}": "properties",
+    "/rest/api/3/issue/{issueIdOrKey}/remotelink/{linkId}": "remotelink",
+    "/rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}": "worklog",
+    "/rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}/properties/{propertyKey}": "properties",
+    "/rest/api/3/issueLink/{linkId}": "issueLink",
+    "/rest/api/3/issueLinkType/{issueLinkTypeId}": "issueLinkType",
+    "/rest/api/3/issuesecurityschemes/{schemeId}": "issuesecurityschemes",
+    "/rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}": "level",
+    "/rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}/member/{memberId}": "member",
+    "/rest/api/3/issuetype/{issueTypeId}": "issuetype",
+    "/rest/api/3/issuetype/{issueTypeId}/properties/{propertyKey}": "properties",
+    "/rest/api/3/issuetypescheme/{issueTypeSchemeId}": "issuetypescheme",
+    "/rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype/{issueTypeId}": "issuetype",
+    "/rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}": "issuetypescreenscheme",
+    "/rest/api/3/license/approximateLicenseCount/product/{applicationKey}": "product",
+    "/rest/api/3/notificationscheme/{notificationSchemeId}": "notificationscheme",
+    "/rest/api/3/notificationscheme/{notificationSchemeId}/notification/{notificationId}": "notification",
+    "/rest/api/3/permissionscheme/{schemeId}": "permissionscheme",
+    "/rest/api/3/permissionscheme/{schemeId}/permission/{permissionId}": "permission",
+    "/rest/api/3/plans/plan/{planId}": "plan",
+    "/rest/api/3/plans/plan/{planId}/team/atlassian/{atlassianTeamId}": "atlassian",
+    "/rest/api/3/plans/plan/{planId}/team/planonly/{planOnlyTeamId}": "planonly",
+    "/rest/api/3/policies/project/{projectIdOrKey}": "project",
+    "/rest/api/3/policies/{policyId}": "policies",
+    "/rest/api/3/priority/{id}": "priority",
+    "/rest/api/3/priorityscheme/{schemeId}": "priorityscheme",
+    "/rest/api/3/project/type/{projectTypeKey}": "type",
+    "/rest/api/3/project/{projectIdOrKey}": "project",
+    "/rest/api/3/project/{projectIdOrKey}/avatar/{id}": "avatar",
+    "/rest/api/3/project/{projectIdOrKey}/features/{featureKey}": "features",
+    "/rest/api/3/project/{projectIdOrKey}/properties/{propertyKey}": "properties",
+    "/rest/api/3/project/{projectIdOrKey}/role/{id}": "role",
+    "/rest/api/3/projectCategory/{id}": "projectCategory",
+    "/rest/api/3/redact/status/{jobId}": "status",
+    "/rest/api/3/resolution/{id}": "resolution",
+    "/rest/api/3/role/{id}": "role",
+    "/rest/api/3/screens/addToDefault/{fieldId}": "addToDefault",
+    "/rest/api/3/screens/{screenId}": "screens",
+    "/rest/api/3/screens/{screenId}/tabs/{tabId}": "tabs",
+    "/rest/api/3/screens/{screenId}/tabs/{tabId}/fields/{id}": "fields",
+    "/rest/api/3/screens/{screenId}/tabs/{tabId}/move/{pos}": "move",
+    "/rest/api/3/screenscheme/{screenSchemeId}": "screenscheme",
+    "/rest/api/3/securitylevel/{id}": "securitylevel",
+    "/rest/api/3/status/{idOrName}": "status",
+    "/rest/api/3/statuscategory/{idOrKey}": "statuscategory",
+    "/rest/api/3/statuses/{statusId}": "statuses",
+    "/rest/api/3/statuses/{statusId}/project/{projectId}": "project",
+    "/rest/api/3/task/{taskId}": "task",
+    "/rest/api/3/uiModifications/{uiModificationId}": "uiModifications",
+    "/rest/api/3/universal_avatar/type/{type}": "type",
+    "/rest/api/3/universal_avatar/type/{type}/owner/{entityId}": "owner",
+    "/rest/api/3/universal_avatar/type/{type}/owner/{entityId}/avatar/{id}": "avatar",
+    "/rest/api/3/universal_avatar/view/type/{type}": "type",
+    "/rest/api/3/universal_avatar/view/type/{type}/avatar/{id}": "avatar",
+    "/rest/api/3/universal_avatar/view/type/{type}/owner/{entityId}": "owner",
+    "/rest/api/3/user/properties/{propertyKey}": "properties",
+    "/rest/api/3/version/{versionId}": "version",
+    "/rest/api/3/version/{versionId}/mergeto/{moveIssuesTo}": "mergeto",
+    "/rest/api/3/version/{versionId}/relatedwork/{relatedWorkId}": "relatedwork",
+    "/rest/api/3/workflow/{workflowId}": "workflow",
+    "/rest/api/3/workflow/{workflowId}/project/{projectId}": "project",
+    "/rest/api/3/workflowscheme/{workflowSchemeId}": "workflowscheme",
+    "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/issuetype/{issueType}": "issuetype",
+    "/rest/api/3/workflowscheme/{workflowSchemeId}/issuetype/{issueType}": "issuetype",
+    "/rest/atlassian-connect/1/addons/{addonKey}": "addons",
+    "/rest/atlassian-connect/1/addons/{addonKey}/properties/{propertyKey}": "properties",
+    "/rest/atlassian-connect/1/migration/properties/{entityType}": "properties",
+    "/rest/atlassian-connect/1/migration/{connectKey}/{jiraIssueFieldsKey}": "fields",
+    "/rest/forge/1/app/properties/{propertyKey}": "properties",
+    "/rest/atlassian-connect/1": "v1",
+    "/rest/forge/1": "v1"
+  },
+  "operations": {
+    "POST /rest/api/3/agents/bulk/invoke/batch": "callAsFunction",
+    "POST /rest/api/3/agents/bulk/invoke/uniform": "callAsFunction",
+    "POST /rest/api/3/agents/sessions/search": "callAsFunction",
+    "PUT /rest/api/3/announcementBanner": "set",
+    "POST /rest/api/3/app/field/context/configuration/list": "callAsFunction",
+    "PUT /rest/api/3/app/field/{fieldIdOrKey}/context/configuration": "update",
+    "PUT /rest/api/3/app/field/{fieldIdOrKey}/value": "update",
+    "PUT /rest/api/3/application-properties/{id}": "set",
+    "POST /rest/api/3/bulk/issues/delete": "callAsFunction",
+    "POST /rest/api/3/bulk/issues/move": "callAsFunction",
+    "POST /rest/api/3/bulk/issues/transition": "callAsFunction",
+    "POST /rest/api/3/bulk/issues/unwatch": "callAsFunction",
+    "POST /rest/api/3/bulk/issues/watch": "callAsFunction",
+    "POST /rest/api/3/changelog/bulkfetch": "callAsFunction",
+    "POST /rest/api/3/comment/list": "callAsFunction",
+    "PUT /rest/api/3/comment/{commentId}/properties/{propertyKey}": "set",
+    "PUT /rest/api/3/component/{id}": "update",
+    "PUT /rest/api/3/config/fieldschemes/fields": "update",
+    "PUT /rest/api/3/config/fieldschemes/fields/parameters": "update",
+    "PUT /rest/api/3/config/fieldschemes/projects": "update",
+    "PUT /rest/api/3/config/fieldschemes/{id}": "update",
+    "PUT /rest/api/3/configuration/timetracking": "set",
+    "PUT /rest/api/3/configuration/timetracking/options": "set",
+    "PUT /rest/api/3/dashboard/bulk/edit": "callAsFunction",
+    "GET /rest/api/3/dashboard/search": "callAsFunction",
+    "POST /rest/api/3/dashboard/{dashboardId}/gadget": "add",
+    "PUT /rest/api/3/dashboard/{dashboardId}/gadget/{gadgetId}": "update",
+    "PUT /rest/api/3/dashboard/{dashboardId}/items/{itemId}/properties/{propertyKey}": "set",
+    "PUT /rest/api/3/dashboard/{dashboardId}": "update",
+    "POST /rest/api/3/expression/analyse": "callAsFunction",
+    "POST /rest/api/3/expression/eval": "callAsFunction",
+    "POST /rest/api/3/expression/evaluate": "callAsFunction",
+    "PUT /rest/api/3/field/association": "update",
+    "GET /rest/api/3/field/search": "callAsFunction",
+    "PUT /rest/api/3/field/{fieldId}": "update",
+    "PUT /rest/api/3/field/{fieldId}/context/defaultValue": "set",
+    "PUT /rest/api/3/field/{fieldId}/context/defaultValues": "set",
+    "PUT /rest/api/3/field/{fieldId}/context/{contextId}": "update",
+    "PUT /rest/api/3/field/{fieldId}/context/{contextId}/issuetype": "update",
+    "POST /rest/api/3/field/{fieldId}/context/{contextId}/issuetype/remove": "callAsFunction",
+    "PUT /rest/api/3/field/{fieldId}/context/{contextId}/option": "update",
+    "PUT /rest/api/3/field/{fieldId}/context/{contextId}/option/move": "callAsFunction",
+    "PUT /rest/api/3/field/{fieldId}/context/{contextId}/project": "set",
+    "POST /rest/api/3/field/{fieldId}/context/{contextId}/project/remove": "callAsFunction",
+    "GET /rest/api/3/field/{fieldId}/option/suggestions/edit": "callAsFunction",
+    "GET /rest/api/3/field/{fieldId}/option/suggestions/search": "callAsFunction",
+    "PUT /rest/api/3/field/{fieldId}/option/{optionId}": "update",
+    "PUT /rest/api/3/fieldconfiguration/{id}": "update",
+    "PUT /rest/api/3/fieldconfiguration/{id}/fields": "update",
+    "PUT /rest/api/3/fieldconfigurationscheme/project": "set",
+    "PUT /rest/api/3/fieldconfigurationscheme/{id}": "update",
+    "PUT /rest/api/3/fieldconfigurationscheme/{id}/mapping": "set",
+    "POST /rest/api/3/fieldconfigurationscheme/{id}/mapping/delete": "callAsFunction",
+    "PUT /rest/api/3/filter/defaultShareScope": "set",
+    "GET /rest/api/3/filter/search": "callAsFunction",
+    "PUT /rest/api/3/filter/{id}": "update",
+    "PUT /rest/api/3/filter/{id}/columns": "set",
+    "PUT /rest/api/3/filter/{id}/favourite": "set",
+    "PUT /rest/api/3/filter/{id}/owner": "update",
+    "POST /rest/api/3/filter/{id}/permission": "add",
+    "POST /rest/api/3/group/user": "add",
+    "GET /rest/api/3/groups/picker": "callAsFunction",
+    "POST /rest/api/3/issue/archive": "matching",
+    "PUT /rest/api/3/issue/archive": "callAsFunction",
+    "POST /rest/api/3/issue/bulkfetch": "callAsFunction",
+    "GET /rest/api/3/issue/picker": "callAsFunction",
+    "PUT /rest/api/3/issue/properties/{propertyKey}": "update",
+    "PUT /rest/api/3/issue/unarchive": "callAsFunction",
+    "PUT /rest/api/3/issue/{issueIdOrKey}": "update",
+    "PUT /rest/api/3/issue/{issueIdOrKey}/assignee": "set",
+    "POST /rest/api/3/issue/{issueIdOrKey}/attachments": "attach",
+    "POST /rest/api/3/issue/{issueIdOrKey}/changelog/list": "callAsFunction",
+    "POST /rest/api/3/issue/{issueIdOrKey}/comment": "add",
+    "PUT /rest/api/3/issue/{issueIdOrKey}/comment/{id}": "update",
+    "PUT /rest/api/3/issue/{issueIdOrKey}/properties/{propertyKey}": "set",
+    "PUT /rest/api/3/issue/{issueIdOrKey}/remotelink/{linkId}": "update",
+    "POST /rest/api/3/issue/{issueIdOrKey}/votes": "add",
+    "POST /rest/api/3/issue/{issueIdOrKey}/watchers": "add",
+    "POST /rest/api/3/issue/{issueIdOrKey}/worklog": "add",
+    "POST /rest/api/3/issue/{issueIdOrKey}/worklog/move": "callAsFunction",
+    "PUT /rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}": "update",
+    "PUT /rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}/properties/{propertyKey}": "set",
+    "PUT /rest/api/3/issueLinkType/{issueLinkTypeId}": "update",
+    "PUT /rest/api/3/issues/archive/export": "callAsFunction",
+    "PUT /rest/api/3/issuesecurityschemes/level/default": "set",
+    "PUT /rest/api/3/issuesecurityschemes/project": "update",
+    "GET /rest/api/3/issuesecurityschemes/search": "callAsFunction",
+    "PUT /rest/api/3/issuesecurityschemes/{schemeId}": "update",
+    "PUT /rest/api/3/issuesecurityschemes/{schemeId}/level": "update",
+    "PUT /rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}": "update",
+    "PUT /rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}/member": "update",
+    "PUT /rest/api/3/issuetype/{issueTypeId}": "update",
+    "PUT /rest/api/3/issuetype/{issueTypeId}/properties/{propertyKey}": "set",
+    "PUT /rest/api/3/issuetypescheme/project": "set",
+    "PUT /rest/api/3/issuetypescheme/{issueTypeSchemeId}": "update",
+    "PUT /rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype": "update",
+    "PUT /rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype/move": "callAsFunction",
+    "PUT /rest/api/3/issuetypescreenscheme/project": "set",
+    "PUT /rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}": "update",
+    "PUT /rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/mapping": "update",
+    "PUT /rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/mapping/default": "update",
+    "POST /rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/mapping/remove": "callAsFunction",
+    "POST /rest/api/3/jql/function/computation/search": "callAsFunction",
+    "POST /rest/api/3/jql/match": "callAsFunction",
+    "POST /rest/api/3/jql/parse": "callAsFunction",
+    "POST /rest/api/3/jql/pdcleaner": "callAsFunction",
+    "POST /rest/api/3/jql/sanitize": "callAsFunction",
+    "PUT /rest/api/3/mypreferences": "set",
+    "PUT /rest/api/3/mypreferences/locale": "set",
+    "PUT /rest/api/3/notificationscheme/{notificationSchemeId}": "update",
+    "PUT /rest/api/3/notificationscheme/{notificationSchemeId}/notification": "update",
+    "POST /rest/api/3/permissions/check": "callAsFunction",
+    "PUT /rest/api/3/permissionscheme/{schemeId}": "update",
+    "PUT /rest/api/3/plans/plan/{planId}": "update",
+    "PUT /rest/api/3/plans/plan/{planId}/archive": "callAsFunction",
+    "POST /rest/api/3/plans/plan/{planId}/team/atlassian": "add",
+    "PUT /rest/api/3/plans/plan/{planId}/team/atlassian/{atlassianTeamId}": "update",
+    "PUT /rest/api/3/plans/plan/{planId}/team/planonly/{planOnlyTeamId}": "update",
+    "PUT /rest/api/3/plans/plan/{planId}/trash": "callAsFunction",
+    "PUT /rest/api/3/policies/project/{projectIdOrKey}/policies": "set",
+    "POST /rest/api/3/policies/{policyId}/apply": "apply",
+    "PUT /rest/api/3/priority/default": "set",
+    "PUT /rest/api/3/priority/move": "callAsFunction",
+    "GET /rest/api/3/priority/search": "callAsFunction",
+    "PUT /rest/api/3/priority/{id}": "update",
+    "PUT /rest/api/3/priorityscheme/{schemeId}": "update",
+    "PUT /rest/api/3/project-template/edit-template": "callAsFunction",
+    "DELETE /rest/api/3/project-template/remove-template": "callAsFunction",
+    "POST /rest/api/3/project-template/save-template": "callAsFunction",
+    "GET /rest/api/3/project/search": "callAsFunction",
+    "PUT /rest/api/3/project/{projectIdOrKey}": "update",
+    "PUT /rest/api/3/project/{projectIdOrKey}/avatar": "update",
+    "PUT /rest/api/3/project/{projectIdOrKey}/classification-level/default": "update",
+    "PUT /rest/api/3/project/{projectIdOrKey}/features/{featureKey}": "update",
+    "PUT /rest/api/3/project/{projectIdOrKey}/properties/{propertyKey}": "set",
+    "POST /rest/api/3/project/{projectIdOrKey}/role/{id}": "add",
+    "PUT /rest/api/3/project/{projectIdOrKey}/role/{id}": "set",
+    "PUT /rest/api/3/project/{projectIdOrKey}/email": "update",
+    "PUT /rest/api/3/project/{projectIdOrKey}/permissionscheme": "set",
+    "PUT /rest/api/3/projectCategory/{id}": "update",
+    "POST /rest/api/3/redact": "create",
+    "PUT /rest/api/3/resolution/default": "set",
+    "PUT /rest/api/3/resolution/move": "callAsFunction",
+    "GET /rest/api/3/resolution/search": "callAsFunction",
+    "PUT /rest/api/3/resolution/{id}": "update",
+    "PUT /rest/api/3/role/{id}": "replace",
+    "POST /rest/api/3/role/{id}/actors": "add",
+    "POST /rest/api/3/screens/addToDefault/{fieldId}": "add",
+    "PUT /rest/api/3/screens/{screenId}": "update",
+    "POST /rest/api/3/screens/{screenId}/tabs": "add",
+    "PUT /rest/api/3/screens/{screenId}/tabs/{tabId}": "update",
+    "POST /rest/api/3/screens/{screenId}/tabs/{tabId}/fields": "add",
+    "PUT /rest/api/3/screenscheme/{screenSchemeId}": "update",
+    "GET /rest/api/3/search": "callAsFunction",
+    "POST /rest/api/3/search": "post",
+    "POST /rest/api/3/search/approximate-count": "callAsFunction",
+    "PUT /rest/api/3/settings/columns": "set",
+    "PUT /rest/api/3/statuses": "update",
+    "GET /rest/api/3/statuses/search": "callAsFunction",
+    "PUT /rest/api/3/uiModifications/{uiModificationId}": "update",
+    "GET /rest/api/3/user/assignable/search": "callAsFunction",
+    "PUT /rest/api/3/user/columns": "set",
+    "GET /rest/api/3/user/permission/search": "callAsFunction",
+    "GET /rest/api/3/user/picker": "callAsFunction",
+    "PUT /rest/api/3/user/properties/{propertyKey}": "set",
+    "GET /rest/api/3/user/search": "callAsFunction",
+    "GET /rest/api/3/user/viewissue/search": "callAsFunction",
+    "GET /rest/api/3/users/search": "callAsFunction",
+    "PUT /rest/api/3/version/{versionId}": "update",
+    "PUT /rest/api/3/version/{versionId}/mergeto/{moveIssuesTo}": "merge",
+    "PUT /rest/api/3/version/{versionId}/relatedwork": "update",
+    "PUT /rest/api/3/webhook/refresh": "callAsFunction",
+    "POST /rest/api/3/workflow/history/list": "callAsFunction",
+    "PUT /rest/api/3/workflow/rule/config": "update",
+    "PUT /rest/api/3/workflow/rule/config/delete": "callAsFunction",
+    "GET /rest/api/3/workflow/search": "callAsFunction",
+    "POST /rest/api/3/workflows/copy": "callAsFunction",
+    "POST /rest/api/3/workflows/create": "callAsFunction",
+    "POST /rest/api/3/workflows/create/validation": "callAsFunction",
+    "POST /rest/api/3/workflows/preview": "callAsFunction",
+    "GET /rest/api/3/workflows/search": "callAsFunction",
+    "POST /rest/api/3/workflows/update": "callAsFunction",
+    "POST /rest/api/3/workflows/update/validation": "callAsFunction",
+    "PUT /rest/api/3/workflowscheme/project": "set",
+    "POST /rest/api/3/workflowscheme/project/switch": "callAsFunction",
+    "POST /rest/api/3/workflowscheme/read": "callAsFunction",
+    "POST /rest/api/3/workflowscheme/update": "callAsFunction",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}": "replace",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/default": "update",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/draft": "update",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/draft/default": "update",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/draft/issuetype/{issueType}": "set",
+    "POST /rest/api/3/workflowscheme/{workflowSchemeId}/draft/publish": "callAsFunction",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/draft/workflow": "update",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/issuetype/{issueType}": "set",
+    "PUT /rest/api/3/workflowscheme/{workflowSchemeId}/workflow": "update",
+    "POST /rest/api/3/worklog/list": "callAsFunction",
+    "PUT /rest/atlassian-connect/1/addons/{addonKey}/properties/{propertyKey}": "update",
+    "PUT /rest/atlassian-connect/1/migration/field": "update",
+    "PUT /rest/atlassian-connect/1/migration/properties/{entityType}": "update",
+    "POST /rest/atlassian-connect/1/migration/workflow/rule/search": "callAsFunction",
+    "PUT /rest/forge/1/app/properties/{propertyKey}": "update",
+    "GET /rest/api/3/search/jql": "callAsFunction",
+    "POST /rest/api/3/search/jql": "post",
+    "POST /rest/api/3/workflows": "read",
+    "POST /rest/api/3/workflow/history": "read",
+    "POST /rest/api/3/role/{id}": "update",
+    "POST /rest/api/3/screens/{screenId}/tabs/{tabId}/move/{pos}": "apply",
+    "POST /rest/api/3/issuetype/{issueTypeId}/avatar2": "loadAvatar",
+    "POST /rest/api/3/project/{projectIdOrKey}/avatar2": "loadAvatar",
+    "POST /rest/api/3/workflowscheme/{workflowSchemeId}/createdraft": "createDraft",
+    "POST /rest/api/3/universal_avatar/type/{type}/owner/{entityId}": "create",
+    "POST /rest/api/3/version/{versionId}/removeAndSwap": "removeAndSwap",
+    "GET /rest/api/3/issue/{issueIdOrKey}/changelog": "get",
+    "POST /rest/api/3/permissions/project": "permitted",
+    "GET /rest/api/3/configuration/timetracking/list": "callAsFunction",
+    "POST /rest/api/3/issue/{issueIdOrKey}/transitions": "perform",
+    "POST /rest/api/3/jql/autocompletedata": "post",
+    "POST /rest/api/3/jql/function/computation": "update",
+    "POST /rest/api/3/workflowscheme/update/mappings": "callAsFunction",
+    "POST /rest/api/3/priorityscheme/mappings": "callAsFunction",
+    "POST /rest/api/3/bulk/issues/fields": "edit",
+    "POST /rest/api/3/field/{fieldId}/context/mapping": "list",
+    "POST /rest/api/3/app/field/value": "update",
+    "POST /rest/api/3/issue/watching": "check",
+    "POST /rest/api/3/issue/properties": "set",
+    "POST /rest/api/3/issue/properties/multi": "set",
+    "POST /rest/api/3/forge/panel/action/bulk/async": "submit",
+    "POST /rest/api/3/forge/panel/action/bulk/status": "read",
+    "POST /rest/internal/api/latest/worklog/bulk": "read"
+  },
+  "corrections": {
+    "paths": {
+      "/rest/api/3/dashboard/{dashboardId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the dashboard.",
+              "in": "path",
+              "name": "dashboardId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the dashboard.",
+              "in": "path",
+              "name": "dashboardId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the dashboard to update.",
+              "in": "path",
+              "name": "dashboardId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether admin level permissions are used. It should only be true if the user has *Administer Jira* [global permission](https://confluence.atlassian.com/x/x4dKLg)",
+              "in": "query",
+              "name": "extendAdminPermissions",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/dashboard/{dashboardId}/copy": {
+        "post": {
+          "parameters": [
+            {
+              "in": "path",
+              "name": "dashboardId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether admin level permissions are used. It should only be true if the user has *Administer Jira* [global permission](https://confluence.atlassian.com/x/x4dKLg)",
+              "in": "query",
+              "name": "extendAdminPermissions",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/field/{fieldId}/option": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The index of the first item to return in a page of results (page offset).",
+              "in": "query",
+              "name": "startAt",
+              "schema": {
+                "default": 0,
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The maximum number of items to return per page.",
+              "in": "query",
+              "name": "maxResults",
+              "schema": {
+                "default": 50,
+                "format": "int32",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "x-lists": true
+        },
+        "post": {
+          "parameters": [
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/field/{fieldId}/option/suggestions/edit": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The index of the first item to return in a page of results (page offset).",
+              "in": "query",
+              "name": "startAt",
+              "schema": {
+                "default": 0,
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The maximum number of items to return per page.",
+              "in": "query",
+              "name": "maxResults",
+              "schema": {
+                "default": 50,
+                "format": "int32",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Filters the results to options that are only available in the specified project.",
+              "in": "query",
+              "name": "projectId",
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/field/{fieldId}/option/suggestions/search": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The index of the first item to return in a page of results (page offset).",
+              "in": "query",
+              "name": "startAt",
+              "schema": {
+                "default": 0,
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The maximum number of items to return per page.",
+              "in": "query",
+              "name": "maxResults",
+              "schema": {
+                "default": 50,
+                "format": "int32",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Filters the results to options that are only available in the specified project.",
+              "in": "query",
+              "name": "projectId",
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/field/{fieldId}/option/{optionId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the option to be deleted.",
+              "in": "path",
+              "name": "optionId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the option to be returned.",
+              "in": "path",
+              "name": "optionId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the option to be updated.",
+              "in": "path",
+              "name": "optionId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/field/{fieldId}/option/{optionId}/issue": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the option that will replace the currently selected option.",
+              "in": "query",
+              "name": "replaceWith",
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "A JQL query that specifies the issues to be updated. For example, *project=10000*.",
+              "in": "query",
+              "name": "jql",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether screen security is overridden to enable hidden fields to be edited. Available to Connect and Forge app users with admin permission.",
+              "in": "query",
+              "name": "overrideScreenSecurity",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            },
+            {
+              "description": "Whether screen security is overridden to enable uneditable fields to be edited. Available to Connect and Forge app users with *Administer Jira* [global permission](https://confluence.atlassian.com/x/x4dKLg).",
+              "in": "query",
+              "name": "overrideEditableFlag",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            },
+            {
+              "description": "The field key is specified in the following format: **$(app-key)\\_\\_$(field-key)**. For example, *example-add-on\\_\\_example-issue-field*. To determine the `fieldKey` value, do one of the following:\n\n *  open the app's plugin descriptor, then **app-key** is the key at the top and **field-key** is the key in the `jiraIssueFields` module. **app-key** can also be found in the app listing in the Atlassian Universal Plugin Manager.\n *  run [Get fields](#api-rest-api-3-field-get) and in the field details the value is returned in `key`. For example, `\"key\": \"teams-add-on__team-issue-field\"`",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the option to be deselected.",
+              "in": "path",
+              "name": "optionId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/field/{fieldId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of a custom field.",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/restore": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of a custom field.",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/trash": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of a custom field.",
+              "in": "path",
+              "name": "fieldId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID or key of the issue.",
+              "in": "path",
+              "name": "issueIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the worklog.",
+              "in": "path",
+              "name": "worklogId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether users watching the issue are notified by email.",
+              "in": "query",
+              "name": "notifyUsers",
+              "schema": {
+                "default": true,
+                "type": "boolean"
+              }
+            },
+            {
+              "description": "Defines how to update the issue's time estimate, the options are:\n\n *  `new` Sets the estimate to a specific value, defined in `newEstimate`.\n *  `leave` Leaves the estimate unchanged.\n *  `manual` Increases the estimate by amount specified in `increaseBy`.\n *  `auto` Reduces the estimate by the value of `timeSpent` in the worklog.",
+              "in": "query",
+              "name": "adjustEstimate",
+              "schema": {
+                "default": "auto",
+                "enum": [
+                  "new",
+                  "leave",
+                  "manual",
+                  "auto"
+                ],
+                "type": "string"
+              }
+            },
+            {
+              "description": "The value to set as the issue's remaining time estimate, as days (\\#d), hours (\\#h), or minutes (\\#m or \\#). For example, *2d*. Required when `adjustEstimate` is `new`.",
+              "in": "query",
+              "name": "newEstimate",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The amount to increase the issue's remaining estimate by, as days (\\#d), hours (\\#h), or minutes (\\#m or \\#). For example, *2d*. Required when `adjustEstimate` is `manual`.",
+              "in": "query",
+              "name": "increaseBy",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether the work log entry should be added to the issue even if the issue is not editable, because jira.issue.editable set to false or missing. For example, the issue is closed. Connect and Forge app users with admin permission can use this flag.",
+              "in": "query",
+              "name": "overrideEditableFlag",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID or key of the issue.",
+              "in": "path",
+              "name": "issueIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the worklog.",
+              "in": "path",
+              "name": "worklogId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information about work logs in the response. This parameter accepts\n\n`properties`, which returns worklog properties.",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "default": "",
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID or key the issue.",
+              "in": "path",
+              "name": "issueIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the worklog.",
+              "in": "path",
+              "name": "worklogId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether users watching the issue are notified by email.",
+              "in": "query",
+              "name": "notifyUsers",
+              "schema": {
+                "default": true,
+                "type": "boolean"
+              }
+            },
+            {
+              "description": "Defines how to update the issue's time estimate, the options are:\n\n *  `new` Sets the estimate to a specific value, defined in `newEstimate`.\n *  `leave` Leaves the estimate unchanged.\n *  `auto` Updates the estimate by the difference between the original and updated value of `timeSpent` or `timeSpentSeconds`.",
+              "in": "query",
+              "name": "adjustEstimate",
+              "schema": {
+                "default": "auto",
+                "enum": [
+                  "new",
+                  "leave",
+                  "manual",
+                  "auto"
+                ],
+                "type": "string"
+              }
+            },
+            {
+              "description": "The value to set as the issue's remaining time estimate, as days (\\#d), hours (\\#h), or minutes (\\#m or \\#). For example, *2d*. Required when `adjustEstimate` is `new`.",
+              "in": "query",
+              "name": "newEstimate",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information about worklogs in the response. This parameter accepts `properties`, which returns worklog properties.",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "default": "",
+                "type": "string"
+              }
+            },
+            {
+              "description": "Whether the worklog should be added to the issue even if the issue is not editable. For example, because the issue is closed. Connect and Forge app users with *Administer Jira* [global permission](https://confluence.atlassian.com/x/x4dKLg) can use this flag.",
+              "in": "query",
+              "name": "overrideEditableFlag",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/{schemeId}": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the issue security scheme. Use the [Get issue security schemes](#api-rest-api-3-issuesecurityschemes-get) operation to get a list of issue security scheme IDs.",
+              "in": "path",
+              "name": "schemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the issue security scheme.",
+              "in": "path",
+              "name": "schemeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/{schemeId}/members": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the issue security scheme. Use the [Get issue security schemes](#api-rest-api-3-issuesecurityschemes-get) operation to get a list of issue security scheme IDs.",
+              "in": "path",
+              "name": "schemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The index of the first item to return in a page of results (page offset).",
+              "in": "query",
+              "name": "startAt",
+              "schema": {
+                "default": 0,
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The maximum number of items to return per page.",
+              "in": "query",
+              "name": "maxResults",
+              "schema": {
+                "default": 50,
+                "format": "int32",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The list of issue security level IDs. To include multiple issue security levels separate IDs with ampersand: `issueSecurityLevelId=10000&issueSecurityLevelId=10001`.",
+              "in": "query",
+              "name": "issueSecurityLevelId",
+              "schema": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array",
+                "uniqueItems": true
+              }
+            },
+            {
+              "description": "Use expand to include additional information in the response. This parameter accepts a comma-separated list. Expand options include:\n\n *  `all` Returns all expandable information.\n *  `field` Returns information about the custom field granted the permission.\n *  `group` Returns information about the group that is granted the permission.\n *  `projectRole` Returns information about the project role granted the permission.\n *  `user` Returns information about the user who is granted the permission.",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetype/{issueTypeId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueTypeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the replacement issue type.",
+              "in": "query",
+              "name": "alternativeIssueTypeId",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueTypeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueTypeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/issuetype/{issueTypeId}/alternatives": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueTypeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/issuetype/{issueTypeId}/avatar2": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueTypeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The X coordinate of the top-left corner of the crop region.",
+              "in": "query",
+              "name": "x",
+              "schema": {
+                "default": 0,
+                "format": "int32",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The Y coordinate of the top-left corner of the crop region.",
+              "in": "query",
+              "name": "y",
+              "schema": {
+                "default": 0,
+                "format": "int32",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The length of each side of the crop region.",
+              "in": "query",
+              "name": "size",
+              "required": true,
+              "schema": {
+                "format": "int32",
+                "type": "integer"
+              }
+            }
+          ],
+          "requestBody": {
+            "content": {
+              "*/*": null,
+              "image/*": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/notificationscheme/{notificationSchemeId}": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the notification scheme. Use [Get notification schemes paginated](#api-rest-api-3-notificationscheme-get) to get a list of notification scheme IDs.",
+              "in": "path",
+              "name": "notificationSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information in the response. This parameter accepts a comma-separated list. Expand options include:\n\n *  `all` Returns all expandable information\n *  `field` Returns information about any custom fields assigned to receive an event\n *  `group` Returns information about any groups assigned to receive an event\n *  `notificationSchemeEvents` Returns a list of event associations. This list is returned for all expandable information\n *  `projectRole` Returns information about any project roles assigned to receive an event\n *  `user` Returns information about any users assigned to receive an event",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the notification scheme.",
+              "in": "path",
+              "name": "notificationSchemeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/notificationscheme/{notificationSchemeId}/notification": {
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the notification scheme.",
+              "in": "path",
+              "name": "notificationSchemeId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/email": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The project ID.",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The project ID.",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/hierarchy": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the project.",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/issuesecuritylevelscheme": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The project ID or project key (case sensitive).",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/notificationscheme": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The project ID or project key (case sensitive).",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information in the response. This parameter accepts a comma-separated list. Expand options include:\n\n *  `all` Returns all expandable information\n *  `field` Returns information about any custom fields assigned to receive an event\n *  `group` Returns information about any groups assigned to receive an event\n *  `notificationSchemeEvents` Returns a list of event associations. This list is returned for all expandable information\n *  `projectRole` Returns information about any project roles assigned to receive an event\n *  `user` Returns information about any users assigned to receive an event",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/permissionscheme": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The project ID or project key (case sensitive).",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information in the response. This parameter accepts a comma-separated list. Note that permissions are included when you specify any value. Expand options include:\n\n *  `all` Returns all expandable information.\n *  `field` Returns information about the custom field granted the permission.\n *  `group` Returns information about the group that is granted the permission.\n *  `permissions` Returns all permission grants for each permission scheme.\n *  `projectRole` Returns information about the project role granted the permission.\n *  `user` Returns information about the user who is granted the permission.",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The project ID or project key (case sensitive).",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information in the response. This parameter accepts a comma-separated list. Note that permissions are included when you specify any value. Expand options include:\n\n *  `all` Returns all expandable information.\n *  `field` Returns information about the custom field granted the permission.\n *  `group` Returns information about the group that is granted the permission.\n *  `permissions` Returns all permission grants for each permission scheme.\n *  `projectRole` Returns information about the project role granted the permission.\n *  `user` Returns information about the user who is granted the permission.",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/securitylevel": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The project ID or project key (case sensitive).",
+              "in": "path",
+              "name": "projectIdOrKey",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/universal_avatar/type/{type}/owner/{entityId}/avatar/{id}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The avatar type.",
+              "in": "path",
+              "name": "type",
+              "required": true,
+              "schema": {
+                "enum": [
+                  "project",
+                  "issuetype",
+                  "priority"
+                ],
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the item the avatar is associated with.",
+              "in": "path",
+              "name": "entityId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the avatar.",
+              "in": "path",
+              "name": "id",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/version/{versionId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the version to update `fixVersion` to when the field contains the deleted version. The replacement version must be in the same project as the version being deleted and cannot be the version being deleted.",
+              "in": "query",
+              "name": "moveFixIssuesTo",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the version to update `affectedVersion` to when the field contains the deleted version. The replacement version must be in the same project as the version being deleted and cannot be the version being deleted.",
+              "in": "query",
+              "name": "moveAffectedIssuesTo",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Use [expand](#expansion) to include additional information about version in the response. This parameter accepts a comma-separated list. Expand options include:\n\n *  `operations` Returns the list of operations available for this version.\n *  `issuesstatus` Returns the count of issues in this version for each of the status categories *to do*, *in progress*, *done*, and *unmapped*. The *unmapped* property represents the number of issues with a status other than *to do*, *in progress*, and *done*.\n *  `driver` Returns the Atlassian account ID of the version driver.\n *  `approvers` Returns a list containing the Atlassian account IDs of approvers for this version.",
+              "in": "query",
+              "name": "expand",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/version/{versionId}/mergeto/{moveIssuesTo}": {
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the version to delete.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "The ID of the version to merge into.",
+              "in": "path",
+              "name": "moveIssuesTo",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/version/{versionId}/move": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of the version to be moved.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/version/{versionId}/relatedIssueCounts": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/version/{versionId}/relatedwork": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the version to update the related work on. For the related work id, pass it to the input JSON.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/version/{versionId}/removeAndSwap": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/version/{versionId}/unresolvedIssueCount": {
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the version.",
+              "in": "path",
+              "name": "versionId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflow/{workflowId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The entity ID of the workflow.",
+              "in": "path",
+              "name": "workflowId",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme. Find this ID by editing the desired workflow scheme in Jira. The ID is shown in the URL as `schemeId`. For example, *schemeId=10301*.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ],
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme. Find this ID by editing the desired workflow scheme in Jira. The ID is shown in the URL as `schemeId`. For example, *schemeId=10301*.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Returns the workflow scheme's draft rather than scheme itself, if set to true. If the workflow scheme does not have a draft, then the workflow scheme is returned.",
+              "in": "query",
+              "name": "returnDraftIfExists",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme. Find this ID by editing the desired workflow scheme in Jira. The ID is shown in the URL as `schemeId`. For example, *schemeId=10301*.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/createdraft": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of the active workflow scheme that the draft is created from.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/default": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Set to true to create or update the draft of a workflow scheme and delete the mapping from the draft, when the workflow scheme cannot be edited. Defaults to `false`.",
+              "in": "query",
+              "name": "updateDraftIfNeeded",
+              "schema": {
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Set to `true` to return the default workflow for the workflow scheme's draft rather than scheme itself. If the workflow scheme does not have a draft, then the default workflow for the workflow scheme is returned.",
+              "in": "query",
+              "name": "returnDraftIfExists",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/draft": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the active workflow scheme that the draft was created from.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the active workflow scheme that the draft was created from.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the active workflow scheme that the draft was created from.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/default": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/issuetype/{issueType}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueType",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueType",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueType",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/publish": {
+        "post": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "Whether the request only performs a validation.",
+              "in": "query",
+              "name": "validateOnly",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ],
+          "responses": {
+            "303": {
+              "x-success": true
+            }
+          }
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/draft/workflow": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The name of the workflow.",
+              "in": "query",
+              "name": "workflowName",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The name of a workflow in the scheme. Limits the results to the workflow-issue type mapping for the specified workflow.",
+              "in": "query",
+              "name": "workflowName",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme that the draft belongs to.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The name of the workflow.",
+              "in": "query",
+              "name": "workflowName",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/issuetype/{issueType}": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueType",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Set to true to create or update the draft of a workflow scheme and update the mapping in the draft, when the workflow scheme cannot be edited. Defaults to `false`.",
+              "in": "query",
+              "name": "updateDraftIfNeeded",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueType",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Returns the mapping from the workflow scheme's draft rather than the workflow scheme, if set to true. If no draft exists, the mapping from the workflow scheme is returned.",
+              "in": "query",
+              "name": "returnDraftIfExists",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The ID of the issue type.",
+              "in": "path",
+              "name": "issueType",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/workflowscheme/{workflowSchemeId}/workflow": {
+        "delete": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The name of the workflow.",
+              "in": "query",
+              "name": "workflowName",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Set to true to create or update the draft of a workflow scheme and delete the mapping from the draft, when the workflow scheme cannot be edited. Defaults to `false`.",
+              "in": "query",
+              "name": "updateDraftIfNeeded",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The name of a workflow in the scheme. Limits the results to the workflow-issue type mapping for the specified workflow.",
+              "in": "query",
+              "name": "workflowName",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "description": "Returns the mapping from the workflow scheme's draft rather than the workflow scheme, if set to true. If no draft exists, the mapping from the workflow scheme is returned.",
+              "in": "query",
+              "name": "returnDraftIfExists",
+              "schema": {
+                "default": false,
+                "type": "boolean"
+              }
+            }
+          ]
+        },
+        "put": {
+          "parameters": [
+            {
+              "description": "The ID of the workflow scheme.",
+              "in": "path",
+              "name": "workflowSchemeId",
+              "required": true,
+              "schema": {
+                "format": "int64",
+                "type": "integer"
+              }
+            },
+            {
+              "description": "The name of the workflow.",
+              "in": "query",
+              "name": "workflowName",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/rest/api/3/announcementBanner": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/app/field/value": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/app/field/{fieldIdOrKey}/context/configuration": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/app/field/{fieldIdOrKey}/value": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/comment/{commentId}/properties/{propertyKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/config/fieldschemes/fields": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/config/fieldschemes/fields/parameters": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/config/fieldschemes/projects": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/configuration/timetracking": {
+        "get": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/dashboard/{dashboardId}/gadget/{gadgetId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/dashboard/{dashboardId}/items/{itemId}/properties/{propertyKey}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/association": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/defaultValue": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/defaultValues": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}/issuetype": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}/issuetype/remove": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}/option/move": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}/project": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}/project/remove": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/fieldconfiguration/{id}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/fieldconfiguration/{id}/fields": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/fieldconfigurationscheme/project": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/fieldconfigurationscheme/{id}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/fieldconfigurationscheme/{id}/mapping": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/fieldconfigurationscheme/{id}/mapping/delete": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/filter/{id}/columns": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          },
+          "requestBody": {
+            "content": {
+              "*/*": null,
+              "multipart/form-data": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/filter/{id}/owner": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IssueBean"
+                  }
+                }
+              }
+            },
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/assignee": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/notify": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/properties/{propertyKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/remotelink/{linkId}": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/transitions": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/votes": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/watchers": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}/properties/{propertyKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issueLink": {
+        "post": {
+          "responses": {
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/level/default": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/{schemeId}/level": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}/member": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/{schemeId}/level/{levelId}/member/{memberId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetype/{issueTypeId}/properties/{propertyKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescheme/project": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescheme/{issueTypeSchemeId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype/move": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype/{issueTypeId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/project": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/mapping": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/mapping/default": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/mapping/remove": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/jql/function/computation": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/mypreferences": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/mypreferences/locale": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/notificationscheme/{notificationSchemeId}/notification/{notificationId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          },
+          "requestBody": {
+            "content": {
+              "application/json-patch+json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PatchOperation"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}/archive": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}/team/atlassian": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}/team/atlassian/{atlassianTeamId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          },
+          "requestBody": {
+            "content": {
+              "application/json-patch+json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PatchOperation"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}/team/planonly/{planOnlyTeamId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          },
+          "requestBody": {
+            "content": {
+              "application/json-patch+json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PatchOperation"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}/trash": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/policies/project/{projectIdOrKey}/policies": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/policies/project/{projectIdOrKey}/validate": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/priority/default": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/priority/move": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/priority/{id}": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/priorityscheme/{schemeId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project-template": {
+        "post": {
+          "responses": {
+            "303": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project-template/edit-template": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project-template/remove-template": {
+        "delete": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/archive": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/avatar": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/classification-level/default": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/properties/{propertyKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/resolution/default": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/resolution/move": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/resolution/{id}": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/screens/addToDefault/{fieldId}": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/screens/{screenId}/tabs/{tabId}/fields/{id}/move": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/screens/{screenId}/tabs/{tabId}/move/{pos}": {
+        "post": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/screenscheme/{screenSchemeId}": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/statuses": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/task/{taskId}/cancel": {
+        "post": {
+          "responses": {
+            "202": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/uiModifications/{uiModificationId}": {
+        "delete": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/user/columns": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          },
+          "requestBody": {
+            "content": {
+              "*/*": null,
+              "multipart/form-data": null,
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserColumnRequestBody"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/user/properties/{propertyKey}": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "201": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/workflowscheme/project": {
+        "put": {
+          "responses": {
+            "204": {
+              "content": null
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/workflowscheme/update": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": null
+            },
+            "303": {
+              "x-success": true
+            }
+          }
+        }
+      },
+      "/rest/atlassian-connect/1/migration/field": {
+        "put": {
+          "responses": {
+            "200": {
+              "content": null
+            }
+          }
+        }
+      },
+      "/rest/api/3/attachment/content/{id}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "Content-Type": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              },
+              "content": {
+                "*/*": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            },
+            "206": {
+              "headers": {
+                "Content-Type": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              },
+              "content": {
+                "*/*": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            },
+            "303": {
+              "x-success": true,
+              "headers": {
+                "Location": {
+                  "schema": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/attachment/thumbnail/{id}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "Content-Type": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              },
+              "content": {
+                "*/*": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            },
+            "303": {
+              "x-success": true,
+              "headers": {
+                "Location": {
+                  "schema": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/universal_avatar/view/type/{type}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "Content-Type": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              },
+              "content": {
+                "application/json": null,
+                "image/png": null,
+                "image/svg+xml": null,
+                "*/*": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/universal_avatar/view/type/{type}/avatar/{id}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "Content-Type": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              },
+              "content": {
+                "application/json": null,
+                "image/png": null,
+                "image/svg+xml": null,
+                "*/*": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/universal_avatar/view/type/{type}/owner/{entityId}": {
+        "get": {
+          "responses": {
+            "200": {
+              "headers": {
+                "Content-Type": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              },
+              "content": {
+                "application/json": null,
+                "image/png": null,
+                "image/svg+xml": null,
+                "*/*": {
+                  "schema": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/avatar2": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "*/*": null,
+              "image/*": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/universal_avatar/type/{type}/owner/{entityId}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "*/*": null,
+              "image/*": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/settings/columns": {
+        "put": {
+          "requestBody": {
+            "content": {
+              "*/*": null,
+              "multipart/form-data": null,
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "$ref": "#/components/schemas/ColumnRequestBody"
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/attachments": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "multipart/form-data": {
+                "schema": {
+                  "type": "object",
+                  "items": null,
+                  "required": [
+                    "file"
+                  ],
+                  "properties": {
+                    "file": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "binary"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/rest/api/3/auditing/record": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/classification-levels": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/comment/{commentId}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/component": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/config/fieldschemes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/config/fieldschemes/{id}/fields": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/config/fieldschemes/{id}/projects": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/dashboard": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/dashboard/gadgets": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/dashboard/{dashboardId}/gadget": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/dashboard/{dashboardId}/items/{itemId}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/data-policy/project": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/search/trashed": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/association/project": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/issuetypemapping": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/projectmapping": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/context/{contextId}/option": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/contexts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/field/{fieldId}/screens": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/fieldconfiguration": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/fieldconfigurationscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/fieldconfigurationscheme/mapping": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/group/bulk": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/group/member": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/invalid-jqls-access-log": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/createmeta/{projectIdOrKey}/issuetypes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/createmeta/{projectIdOrKey}/issuetypes/{issueTypeId}": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/comment": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/worklog": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issue/{issueIdOrKey}/worklog/{worklogId}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issueLinkType": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuesecurityschemes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/level": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/level/member": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuesecurityschemes/project": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetype/{issueTypeId}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescheme/mapping": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/mapping": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/issuetypescreenscheme/{issueTypeScreenSchemeId}/project": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/label": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/notificationscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/notificationscheme/project": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/permissionscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/permissionscheme/{schemeId}/permission": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/plans/plan": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/plans/plan/{planId}/team": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/policies": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/priorityscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/priorityscheme/priorities/available": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/priorityscheme/{schemeId}/priorities": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/priorityscheme/{schemeId}/projects": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/component": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/features": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/project/{projectIdOrKey}/version": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/projects/fields": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/screens": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/screenscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/uiModifications": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/user/bulk": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/user/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/user/search/query": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/user/search/query/key": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/webhook": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/webhook/failed": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/workflow/rule/config": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/workflowscheme": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/worklog/deleted": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/api/3/worklog/updated": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/atlassian-connect/1/addons/{addonKey}/properties": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/atlassian-connect/1/app/module/dynamic": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/rest/forge/1/app/properties": {
+        "get": {
+          "x-lists": true
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "PatchOperation": {
+          "type": "object",
+          "description": "One operation of a JSON Patch (RFC 6902).",
+          "required": [
+            "op",
+            "path"
+          ],
+          "properties": {
+            "op": {
+              "type": "string",
+              "enum": [
+                "add",
+                "remove",
+                "replace",
+                "move",
+                "copy",
+                "test"
+              ]
+            },
+            "path": {
+              "type": "string"
+            },
+            "from": {
+              "type": "string"
+            },
+            "value": {}
+          }
+        },
+        "CustomContextVariable": {
+          "type": null,
+          "properties": null,
+          "required": null
+        },
+        "fields": {
+          "type": null,
+          "properties": null,
+          "discriminator": {
+            "mapping": {
+              "mandatoryField": null,
+              "mandatoryFieldForADF": null,
+              "raw": "#/components/schemas/MandatoryFieldValue",
+              "adf": "#/components/schemas/MandatoryFieldValueForADF"
+            }
+          }
+        },
+        "DashboardGadgetPosition": {
+          "required": [
+            "column",
+            "row"
+          ],
+          "properties": {
+            "The column position of the gadget.": null,
+            "The row position of the gadget.": null,
+            "column": {
+              "type": "integer",
+              "format": "int32",
+              "description": "The column position of the gadget."
+            },
+            "row": {
+              "type": "integer",
+              "format": "int32",
+              "description": "The row position of the gadget."
+            }
+          }
+        },
+        "ProjectCreateResourceIdentifier": {
+          "type": "string",
+          "properties": null,
+          "additionalProperties": null
+        },
+        "JiraExpressionEvalContextBean": {
+          "properties": {
+            "custom": {
+              "type": "object",
+              "items": null,
+              "additionalProperties": {
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/CustomContextVariable"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/CustomContextVariable"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "JiraExpressionEvaluateContextBean": {
+          "properties": {
+            "custom": {
+              "type": "object",
+              "items": null,
+              "additionalProperties": {
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/CustomContextVariable"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/CustomContextVariable"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "Attachment": {
+          "properties": {
+            "created": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "BulkOperationProgress": {
+          "properties": {
+            "created": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            },
+            "started": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            },
+            "updated": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "Changelog": {
+          "properties": {
+            "created": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "ExportArchivedIssuesTaskProgressResponse": {
+          "properties": {
+            "submittedTime": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "ProjectInsight": {
+          "properties": {
+            "lastIssueUpdateTime": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "Webhook": {
+          "properties": {
+            "expirationDate": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "WebhooksExpirationDate": {
+          "properties": {
+            "expirationDate": {
+              "type": null,
+              "format": null,
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              ]
+            }
+          }
+        },
+        "JsonNode": {
+          "type": null,
+          "properties": null,
+          "additionalProperties": null
+        },
+        "ContextForProjectAndIssueType": {
+          "properties": {
+            "contextId": {
+              "nullable": true
+            }
+          }
+        },
+        "ContextualConfiguration": {
+          "required": [
+            "id"
+          ]
+        },
+        "AppWorkflowTransitionRule": {
+          "required": [
+            "configuration",
+            "id"
+          ]
+        },
+        "CustomFieldContextOption": {
+          "required": [
+            "id",
+            "value"
+          ]
+        },
+        "FieldMetadata": {
+          "required": [
+            "key",
+            "name",
+            "required"
+          ]
+        },
+        "FieldCreateMetadata": {
+          "required": [
+            "fieldId",
+            "key",
+            "name",
+            "operations",
+            "required"
+          ]
+        },
+        "IssueBulkMovePayload": {
+          "required": []
+        },
+        "SecuritySchemeMembersRequest": {
+          "required": []
+        },
+        "targetToSourcesMapping": {
+          "required": [
+            "inferClassificationDefaults",
+            "inferFieldDefaults",
+            "inferStatusDefaults",
+            "inferSubtaskTypeDefault",
+            "issueIdsOrKeys"
+          ]
+        }
+      }
+    }
+  }
+}
