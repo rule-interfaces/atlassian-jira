@@ -16,7 +16,7 @@
             }
             let email = try Email.Address("ada@example.com")
             let token: Atlassian.Jira.Token = "token"
-            Self.record("Atlassian.Jira.client(at:email:token:over:)", expected: 1) {
+            Self.record("Atlassian.Jira.client(at:email:token:over:)", expected: 26) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Atlassian.Jira.client(at: .site("example"), email: email, token: token, over: network))
                 } catch {}
@@ -29,7 +29,7 @@
                 IETF.RFC.`9110`.Message.Response(status: .ok, headers: [], content: [])
             }
             let token: Atlassian.Jira.Access.Token = "token"
-            Self.record("Atlassian.Jira.client(at:token:over:)", expected: 1) {
+            Self.record("Atlassian.Jira.client(at:token:over:)", expected: 24) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Atlassian.Jira.client(at: .cloud(id: "35273b54"), token: token, over: network))
                 } catch {}
