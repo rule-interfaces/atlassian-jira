@@ -45,7 +45,7 @@ extension AtlassianJiraContracts4.Rest.AtlassianConnect.V1.Migration.Workflow.Ru
 }
 
 extension AtlassianJiraContracts4.Rest.AtlassianConnect.V1.Migration.Workflow.Rule.Search.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var atlassianTransferId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
 
         public init(atlassianTransferId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>) {

@@ -74,7 +74,7 @@ extension AtlassianJiraContracts1.Attachment.Content {
 }
 
 extension AtlassianJiraContracts1.Attachment.Content.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var contentType: String?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
 

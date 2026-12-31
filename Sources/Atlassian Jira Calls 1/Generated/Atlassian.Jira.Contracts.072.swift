@@ -1,5 +1,4 @@
 public import Atlassian_Jira_Contracts_1
-public import Atlassian_Jira_Types
 
 extension Atlassian.Jira.Path.Expression {
     public struct Analyse: Sendable {

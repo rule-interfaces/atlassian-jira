@@ -1,5 +1,4 @@
 public import Atlassian_Jira_Contracts_4
-public import Atlassian_Jira_Types
 
 extension Atlassian.Jira.Path.Workflow.Rule {
     public struct Config: Sendable {

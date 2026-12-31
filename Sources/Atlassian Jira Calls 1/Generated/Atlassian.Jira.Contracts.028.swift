@@ -1,5 +1,4 @@
 public import Atlassian_Jira_Contracts_1
-public import Atlassian_Jira_Types
 public import HTTP
 public import HTTP_Router_Reply
 

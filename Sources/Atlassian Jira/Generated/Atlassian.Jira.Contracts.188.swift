@@ -1,6 +1,5 @@
 public import Atlassian_Jira_Calls_1
 public import Atlassian_Jira_Contracts_3
-public import Atlassian_Jira_Types
 public import Coder
 import Form_IETF_RFC_3986
 public import IETF_RFC_3986

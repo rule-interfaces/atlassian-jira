@@ -1,6 +1,5 @@
 public import Atlassian_Jira_Calls_1
 public import Atlassian_Jira_Contracts_2
-public import Atlassian_Jira_Types
 
 extension Atlassian.Jira.Path.IssuetypeschemeStep.Issuetype {
     public struct Move: Sendable {

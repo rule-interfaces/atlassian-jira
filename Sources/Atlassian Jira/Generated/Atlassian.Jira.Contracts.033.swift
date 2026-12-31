@@ -1,6 +1,5 @@
 public import Atlassian_Jira_Calls_1
 public import Atlassian_Jira_Contracts_4
-public import Atlassian_Jira_Types
 
 extension Atlassian.Jira.Path.Rest.Forge.V1.App {
     public struct Properties: Sendable {

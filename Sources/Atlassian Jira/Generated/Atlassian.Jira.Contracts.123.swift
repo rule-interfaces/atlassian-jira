@@ -1,6 +1,5 @@
 public import Atlassian_Jira_Calls_1
 import Atlassian_Jira_Contracts_2
-public import Atlassian_Jira_Types
 
 extension Atlassian.Jira.Path {
     public struct IssuesecurityschemesStep: Sendable {

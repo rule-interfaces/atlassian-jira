@@ -72,7 +72,7 @@ extension AtlassianJiraContracts4.UniversalAvatar.View.TypeValue.Owner {
 }
 
 extension AtlassianJiraContracts4.UniversalAvatar.View.TypeValue.Owner.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var contentType: String?
 
         public init(contentType: String? = nil) {

@@ -1,5 +1,4 @@
 public import Atlassian_Jira_Contracts_3
-public import Atlassian_Jira_Types
 
 extension Atlassian.Jira.Path.Plans.PlanStep.Team {
     public struct Planonly: Sendable {
