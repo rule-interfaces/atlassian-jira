@@ -1,5 +1,6 @@
 {
   "namespace": "Atlassian.Jira",
+  "description": "Tests/Fixtures/swagger-v3.v3.json",
   "module": "Atlassian Jira",
   "outer": "Atlassian",
   "root": "/rest/api/3",
