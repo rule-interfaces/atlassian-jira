@@ -13,6 +13,8 @@ Nothing in the file was changed: it is byte for byte as fetched.
 
 This repository is independent of Atlassian and not affiliated with it. Jira and Atlassian are trademarks of Atlassian.
 
+Since then the weekly update (`.github/workflows/update.yml`) copies the files again, from the addresses in `source.json`, so the date, checksum, version and count of operations above are those of the first copy, and the history of each file says when its present copy was made.
+
 ## Corrections
 
 The generator reads the description with the corrections of `profile.json`. The file above stays as it is. Unless
