@@ -37,13 +37,13 @@ extension Atlassian.Jira.Failure.Refusal: Coding {
     public func serialize(_ output: Atlassian.Jira.Failure, into buffer: inout HTTP.Router.Response) throws(HTTP.Router.Error) {
         guard case .refused(let status, let messages, let fields) = output else { throw .unprintable }
         buffer.status = status
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Atlassian.Jira.Failure.Explanation.coder.serialize(Atlassian.Jira.Failure.Explanation(messages: messages, fields: fields), into: &text)
+            text = try Atlassian.Jira.Failure.Explanation.coder.serialize(Atlassian.Jira.Failure.Explanation(messages: messages, fields: fields))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
