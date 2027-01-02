@@ -1,0 +1,3 @@
+`Tests/Fixtures/swagger-v3.v3.json` is Atlassian's own description of the Jira Cloud platform REST API, version 3, 632 operations, fetched unchanged on 30 December 2026 from [developer.atlassian.com](https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json). It keeps its own licence, the Apache License 2.0 in `Tests/Fixtures/LICENSE`; the licences of this package cover only what we add. This package is independent of Atlassian, which neither makes nor endorses it. Jira and Atlassian are trademarks of Atlassian.
+
+The generated code follows the corrections in `Tests/Fixtures/profile.json`, which `Tests/Fixtures/NOTICE.md` lists with their reasons.
