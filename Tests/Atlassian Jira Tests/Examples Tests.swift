@@ -23,6 +23,6 @@ extension `Examples Tests` {
                 }
             }
         }
-        #expect(lost == ["get /rest/api/3/project/{projectIdOrKey}/versions 200: at releaseDate, byte 138: Type mismatch: expected string, got number"])
+        #expect(lost == ["get /rest/api/3/project/{projectIdOrKey}/versions 200: at releaseDate: Type mismatch: expected string, got number"])
     }
 }
