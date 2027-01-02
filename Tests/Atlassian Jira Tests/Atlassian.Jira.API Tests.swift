@@ -19,7 +19,7 @@ extension `Atlassian.Jira.API Tests` {
     ) -> Atlassian.Jira.Path {
         Atlassian.Jira.Path(
             Atlassian.Jira.API(sending: { _ in
-                var response = HTTP.Router.Response(status: status, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+                var response = HTTP.Router.Response(status: status, headers: [], content: [Byte](utf8: body))
                 if !body.isEmpty { response.headers.append(field("Content-Type", type)) }
                 for header in headers { response.headers.append(header) }
                 return response

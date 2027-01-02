@@ -19,14 +19,14 @@
             let asked = Mutex<[HTTP.Router.Request]>([])
             let network = HTTP.Client.answered { request in
                 asked.withLock { $0.append(request) }
-                return HTTP.Router.Response(status: .created, headers: [], content: #"{"id":"10000","key":"ED-24"}"#.utf8.map(Byte.init(bitPattern:)))
+                return HTTP.Router.Response(status: .created, headers: [], content: [Byte](utf8: #"{"id":"10000","key":"ED-24"}"#))
             }
             try await call(network)
             return try #require(asked.withLock { $0.first })
         }
 
         private static func text(_ request: HTTP.Router.Request) -> String {
-            String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self)
+            String(decoding: request.content ?? [], as: UTF8.self)
         }
 
         @Test
